@@ -1,4 +1,4 @@
-Blok-tech 
+# Blok-tech 
 Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Backend development & project Tech.
 Op deze pagina bespreek ik deze opdrachten. 
 
