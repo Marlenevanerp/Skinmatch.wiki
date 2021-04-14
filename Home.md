@@ -3,7 +3,7 @@ Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Back
 Op deze pagina bespreek ik deze opdrachten. 
 
 ## Mijn concept 
-* Concept
+* 
 * Job stories 
 * Requirements list
 * Wireframe
