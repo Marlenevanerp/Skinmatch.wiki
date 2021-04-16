@@ -1,3 +1,8 @@
+Uit de gekozen jobstory heb ik een requirements list opgesteld 
+
+Gekozen jobstory: 
+3. Wanneer ik op de homepagina ben wil ik een button onder een foto zien, zodat ik met ze in contact kan komen.
+
 ## Requirements list
 Gebruikerseisen:
 1. De gebruiker wil naam, huidprobleem etc zien voordat ik op contact klik.
