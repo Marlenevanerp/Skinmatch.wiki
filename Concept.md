@@ -8,7 +8,9 @@ De feature werkt als volgt:
 > - De gebruiker maakt eerst een account aan.
 > - De gebruiker krijgt algemene vragen over de huid
 > - De gebruiker krijgt informatie & producten te zien op basis van de algemene vragen.
-> - De gebruiker kan chatten met andere mensen voor steun, ervaringen delen of advies geven. 
+> - De gebruiker kan chatten met andere mensen voor steun, ervaringen delen of advies geven.
+
+
 
 ## Doelgroep
 SkinMatching is voor mensen die een beetje onzeker zijn en die het allemaal even niet meer weten wat ze met hun huid aanmoeten. Ze hebben geen idee meer welke producten zij moeten gebruiken en wat wel werkt.  
