@@ -5,7 +5,7 @@ Op deze pagina bespreek ik deze opdrachten.
 ## Mijn concept 
 * [Concept](https://github.com/Marlenevanerp/Skinmatch/wiki/Concept)
 * [5 Job stories](https://github.com/Marlenevanerp/Skinmatch/wiki/5-Job-stories)
-* Requirements list
+* [Requirements list](https://github.com/Marlenevanerp/Skinmatch/wiki/Requirements-list)
 * Wireframe
 
 
