@@ -14,6 +14,6 @@ Op deze pagina bespreek ik deze opdrachten.
 
 
 ## Frontend development 2
-> Progressive Enhancement 
+> [Progressive Enhancement](https://github.com/Marlenevanerp/Skinmatch/wiki/Progressive-enhancement)
 
 
