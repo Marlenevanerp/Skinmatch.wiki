@@ -14,5 +14,6 @@ Op deze pagina bespreek ik deze opdrachten.
 
 
 ## Frontend development 2
+> Progressive Enhancement 
 
 
