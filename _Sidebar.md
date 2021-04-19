@@ -3,6 +3,6 @@ Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Back
 
 ## Concept
 1. > [Concept](https://github.com/Marlenevanerp/Skinmatch/wiki/Concept)
-2. > 5 job stories
+2. > [5 Job stories](https://github.com/Marlenevanerp/Skinmatch/wiki/5-Job-stories)
 3. > Requirements list
 4. > Wireframes
