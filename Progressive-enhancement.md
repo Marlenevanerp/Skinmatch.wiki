@@ -3,3 +3,15 @@ Het woord progressive enhancement werd in 2003 voor het eerst gebruikt door Nick
 De laatste jaren is de diversieteit van verschillende apparaten flink gestegen. Daardoor is de verschiedenheid tussen de apparaten ook gaan groeien en uiteindelijk hebben we te maken met verschillen browsermogelijkheden. En daar komt PE van pas. Als developers willen we bij moderne smartphones en nieuwe desktopgebruikers de focus leggen op het interactieve deel. Echter is het ook nog van belang dat wat oudere browsers en devices blijven ondersteunen. Dit is te realiseren door te ontwikkelen vanuit PE. We starten met een eenvoudige bruikbare ervaring, en verrijken de gebruikerservaring stap voor stap wanneer we er zeker van zijn dat browsers deze verrijking ondersteunen.
 
 Om er iets dieper op het begrip PE (progressive enhancement) in te gaan. 
+
+
+
+## APA Bronnenlijst
+
+* Ontwikkelen met progressive enhancement · Fronteers. (z.d.). Fronteers. Geraadpleegd op 19 april 2021, van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
+
+* Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+
+***
+
+***
