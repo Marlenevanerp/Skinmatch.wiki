@@ -6,12 +6,12 @@ De laatste jaren is de diversieteit van verschillende apparaten flink gestegen. 
 Progressive enhancement is een strategisch ontwerpfilosofie die een foundation legt voor essentiele inhoud en functionaliteit biedt aan gebruikers. De best mogelijke ervaring wordt alleen geboden aan gebruikers van de modernste browsers die alle vereiste code kunnen uitvoeren.
 
 De PE strategie bestaat uit de volgende kernbegrippen:
-> Basisinhoud moet toegankelijk zijn voor alle webbrowsers
-> De basisfunctionaliteit moet toegankelijk zijn voor alle webbrowsers
-> Dunne, semantische opmaak bevat alle inhoud
-> Verbeterde lay-out wordt geleverd door extern gekoppelde CSS
-> Verbeterd gedrag wordt geleverd door onopvallend, extern gekoppeld JavaScript
-> De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd
+* > Basisinhoud moet toegankelijk zijn voor alle webbrowsers
+* > De basisfunctionaliteit moet toegankelijk zijn voor alle webbrowsers
+* > Dunne, semantische opmaak bevat alle inhoud
+* > Verbeterde lay-out wordt geleverd door extern gekoppelde CSS
+* > Verbeterd gedrag wordt geleverd door onopvallend, extern gekoppeld JavaScript
+* > De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd
 
 
 
