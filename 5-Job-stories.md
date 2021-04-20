@@ -7,6 +7,6 @@
 
 
 ## Gekozen Jobstory
-> 3. Wanneer ik op de homepagina ben wil ik een button onder een foto zien, zodat ik met ze in contact kan komen. 
+> 3. Wanneer ik op de homepagina ben wil ik op een button kunnen klikken, zodat ik met ze in contact kan komen. 
 
 
