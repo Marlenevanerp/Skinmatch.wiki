@@ -23,6 +23,7 @@ De PE strategie bestaat uit de volgende kernbegrippen:
 
 * Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 
+* freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 ***
 
 ***
