@@ -13,7 +13,7 @@ De PE strategie bestaat uit de volgende kernbegrippen:
 * > Verbeterd gedrag wordt geleverd door onopvallend, extern gekoppeld JavaScript
 * > De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd
 
-### ## Hoe werkt het?
+### Hoe werkt het?
 
 
 
