@@ -10,3 +10,4 @@ Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Back
 ## Backend Development
 
 ## Frontend Development
+1. > [Progressive Enhancement](https://github.com/Marlenevanerp/Skinmatch/wiki/Progressive-enhancement)
